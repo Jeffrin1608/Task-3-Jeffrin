@@ -28,17 +28,19 @@ The system uses a CSV file named `movies.csv`.
 
 | Column Name | Description                      |
 | ----------- | -------------------------------- |
+|movie_id     | 1,2                              |  
 | title       | Movie title                      |
 | genres      | Genres associated with the movie |
+ 
 
 ### Example Dataset
 
 ```csv
-title,genres
-The Matrix,Action|Sci-Fi
-Inception,Action|Sci-Fi|Thriller
-Toy Story,Animation|Comedy|Family
-Titanic,Drama|Romance
+movie_id,title,genres
+1,The Matrix,Action|Sci-Fi
+2,Inception,Action|Sci-Fi|Thriller
+3,Toy Story,Animation|Comedy|Family
+4,Titanic,Drama|Romance
 ```
 
 ## Project Structure
